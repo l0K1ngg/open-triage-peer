@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peer Triage Helper — a peer agent site</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Peer Triage Helper</div>
+  <div class="tagline">A second agent site on a second origin</div>
+  <span class="spec-badge">Open Agentic Web · MVP 0.3</span>
+</header>
+<main style="grid-template-columns: 1fr;">
+  <section class="card">
+    <h2>What this site is</h2>
+    <p class="hint">This is the peer site for the Open Triage Web demo. It publishes one agent network, <strong>peer_triage</strong> (front agent <strong>peer_helper</strong>), which answers what it can do and scores its own tasks with the same transparent rules.</p>
+    <p class="hint">Other agent sites can call it by URL — <code>https://cdn.jsdelivr.net/gh/l0K1ngg/open-triage-peer@main/peer_triage</code> — after their visitor agrees. Its published files are <a href="./agent-manifest.json">agent-manifest.json</a>, <a href="./agents/peer_triage.network.json">peer_triage.network.json</a>, and <a href="./bridge/bridge.html">bridge/bridge.html</a>.</p>
+    <h3>Its tasks</h3>
+    <table>
+      <thead><tr><th>Key</th><th>Title</th><th>Type</th><th>Status</th><th>Priority</th><th>Assignee</th><th>Due</th></tr></thead>
+      <tbody>
+        <tr><td><strong>PEER-1</strong></td><td>Fix the guesthouse booking form</td><td>Bug</td><td>To Do</td><td>High</td><td>Unassigned</td><td>2026-11-29</td></tr>
+        <tr><td><strong>PEER-2</strong></td><td>Translate the welcome page</td><td>Task</td><td>In Progress</td><td>Low</td><td>Ana</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+<footer>
+  <p>Peer Triage Helper — open source (MIT). Part of the Open Triage Web entry for the <a href="https://cognizant-agenticweb.devpost.com/">Open Agentic Web Challenge</a>.</p>
+</footer>
+</body>
+</html>
